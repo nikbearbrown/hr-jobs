@@ -1,0 +1,109 @@
+{
+ "date": "2026-11-30",
+ "total": 1343,
+ "new_today": 10,
+ "baseline_run": false,
+ "by_sub_discipline": {
+  "military_hr": 66,
+  "labor_relations": 7,
+  "employee_relations": 23,
+  "compensation": 108,
+  "benefits_leave": 35,
+  "talent_acquisition": 567,
+  "learning_od": 100,
+  "hris_analytics": 93,
+  "payroll": 32,
+  "hr_operations": 95,
+  "hr_strategy": 32,
+  "generalist": 116,
+  "unclassified": 69
+ },
+ "by_sector": {
+  "corporate": 1159,
+  "federal": 183,
+  "healthcare": 1
+ },
+ "by_source": {
+  "greenhouse": 829,
+  "ashby": 284,
+  "usajobs": 183,
+  "lever": 47
+ },
+ "classified_by": {
+  "title": 1199,
+  "description": 75,
+  "none": 69
+ },
+ "sub_discipline_by_sector": {
+  "military_hr": {
+   "federal": 66
+  },
+  "labor_relations": {
+   "federal": 6,
+   "corporate": 1
+  },
+  "employee_relations": {
+   "federal": 6,
+   "corporate": 17
+  },
+  "compensation": {
+   "corporate": 93,
+   "federal": 15
+  },
+  "benefits_leave": {
+   "federal": 8,
+   "corporate": 27
+  },
+  "talent_acquisition": {
+   "federal": 14,
+   "corporate": 552,
+   "healthcare": 1
+  },
+  "learning_od": {
+   "corporate": 97,
+   "federal": 3
+  },
+  "hris_analytics": {
+   "corporate": 86,
+   "federal": 7
+  },
+  "payroll": {
+   "corporate": 32
+  },
+  "hr_operations": {
+   "federal": 12,
+   "corporate": 83
+  },
+  "hr_strategy": {
+   "federal": 6,
+   "corporate": 26
+  },
+  "generalist": {
+   "corporate": 114,
+   "federal": 2
+  },
+  "unclassified": {
+   "federal": 38,
+   "corporate": 31
+  }
+ },
+ "postings_read": 49958,
+ "dropped": {
+  "not_hr": 47997,
+  "hr_department_other_work": 132,
+  "outside_us": 486,
+  "duplicate": 0
+ },
+ "sources": {
+  "company boards (Greenhouse, Lever, Ashby)": "ok: 627 of 631 boards answered",
+  "USAJOBS (series 0201, 0203)": "ok: 186 postings",
+  "Adzuna (US, HR category)": "no key"
+ },
+ "carried_forward": 0,
+ "boards_failed": [
+  "ashby/bain-capital",
+  "greenhouse/arkoselabs",
+  "greenhouse/thoughtworks",
+  "lever/metlife"
+ ]
+}
