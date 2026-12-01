@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-01",
+ "total": 1326,
+ "new_today": 53,
+ "baseline_run": false,
+ "by_sub_discipline": {
+  "military_hr": 66,
+  "labor_relations": 5,
+  "employee_relations": 22,
+  "compensation": 101,
+  "benefits_leave": 35,
+  "talent_acquisition": 567,
+  "learning_od": 99,
+  "hris_analytics": 93,
+  "payroll": 29,
+  "hr_operations": 95,
+  "hr_strategy": 31,
+  "generalist": 115,
+  "unclassified": 68
+ },
+ "by_sector": {
+  "corporate": 1151,
+  "federal": 174,
+  "healthcare": 1
+ },
+ "by_source": {
+  "greenhouse": 823,
+  "ashby": 281,
+  "usajobs": 174,
+  "lever": 48
+ },
+ "classified_by": {
+  "title": 1184,
+  "description": 74,
+  "none": 68
+ },
+ "sub_discipline_by_sector": {
+  "military_hr": {
+   "federal": 66
+  },
+  "labor_relations": {
+   "federal": 4,
+   "corporate": 1
+  },
+  "employee_relations": {
+   "federal": 5,
+   "corporate": 17
+  },
+  "compensation": {
+   "federal": 10,
+   "corporate": 91
+  },
+  "benefits_leave": {
+   "federal": 8,
+   "corporate": 27
+  },
+  "talent_acquisition": {
+   "federal": 17,
+   "corporate": 549,
+   "healthcare": 1
+  },
+  "learning_od": {
+   "corporate": 96,
+   "federal": 3
+  },
+  "hris_analytics": {
+   "corporate": 87,
+   "federal": 6
+  },
+  "payroll": {
+   "corporate": 29
+  },
+  "hr_operations": {
+   "federal": 11,
+   "corporate": 84
+  },
+  "hr_strategy": {
+   "federal": 6,
+   "corporate": 25
+  },
+  "generalist": {
+   "corporate": 114,
+   "federal": 1
+  },
+  "unclassified": {
+   "federal": 37,
+   "corporate": 31
+  }
+ },
+ "postings_read": 49830,
+ "dropped": {
+  "not_hr": 47890,
+  "hr_department_other_work": 131,
+  "outside_us": 484,
+  "duplicate": 0
+ },
+ "sources": {
+  "company boards (Greenhouse, Lever, Ashby)": "ok: 625 of 631 boards answered",
+  "USAJOBS (series 0201, 0203)": "ok: 177 postings",
+  "Adzuna (US, HR category)": "no key"
+ },
+ "carried_forward": 1,
+ "boards_failed": [
+  "ashby/bain-capital",
+  "ashby/cursor",
+  "greenhouse/arkoselabs",
+  "greenhouse/thoughtworks",
+  "lever/latch",
+  "lever/metlife"
+ ]
+}
