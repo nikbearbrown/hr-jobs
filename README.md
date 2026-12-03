@@ -12,8 +12,8 @@ sub-discipline, and adds notes about its title. It does not rank anything.
   the sources, the rules) and [docs/hr-job-titles.md](docs/hr-job-titles.md) (what HR titles mean).
 
 <!-- headline:start -->
-**On 2026-12-02 the list holds 1,345 open HR listings** from 321 employers in 46 states and territories (1,155 corporate, 189 federal, 1 healthcare). The daily run read 49,857 postings to find them.
-The largest group is talent acquisition (583 listings, 43%). The classifier placed 1,272 listings and left 73 unclassified for a person to look at.
+**On 2026-12-03 the list holds 1,359 open HR listings** from 334 employers in 47 states and territories (1,152 corporate, 206 federal, 1 healthcare). The daily run read 49,835 postings to find them.
+The largest group is talent acquisition (590 listings, 43%). The classifier placed 1,282 listings and left 77 unclassified for a person to look at.
 <!-- headline:end -->
 
 **What it does not cover yet.** Only two kinds of source are being read: company job boards (mostly technology
@@ -39,41 +39,41 @@ A server reads the sources every day at 05:30 UTC, rewrites the list, and rewrit
 ## What is in the list
 
 <!-- stats:start -->
-Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-02**. The daily run rewrites this section, so it always describes the list as it is now.
+Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-03**. The daily run rewrites this section, so it always describes the list as it is now.
 
 ### At a glance
 
 | Measure | Count |
 |---|---:|
-| Open HR listings | 1,345 |
-| Employers | 321 |
-| States and territories with a listing | 46 |
-| Postings read to find them | 49,857 |
-| New since the previous run | 65 |
-| Posted in the last 7 days | 170 (13%) |
-| Posted in the last 30 days | 603 (45%) |
-| Listings that state a salary | 391 (29%) |
-| Listings marked remote | 154 (11%) |
-| Listings marked hybrid | 163 (12%) |
+| Open HR listings | 1,359 |
+| Employers | 334 |
+| States and territories with a listing | 47 |
+| Postings read to find them | 49,835 |
+| New since the previous run | 57 |
+| Posted in the last 7 days | 176 (13%) |
+| Posted in the last 30 days | 618 (45%) |
+| Listings that state a salary | 409 (30%) |
+| Listings marked remote | 153 (11%) |
+| Listings marked hybrid | 160 (12%) |
 
 ### Listings by sub-discipline and sector
 
 | Sub-discipline | Corporate | Federal | Healthcare | Total | Share |
 |---|---:|---:|---:|---:|---:|
-| Military HR (`military_hr`) |  | 69 |  | 69 | 5% |
-| Labor relations (`labor_relations`) | 1 | 6 |  | 7 | 1% |
-| Employee relations (`employee_relations`) | 16 | 7 |  | 23 | 2% |
-| Compensation and classification (`compensation`) | 92 | 8 |  | 100 | 7% |
-| Benefits and leave (`benefits_leave`) | 27 | 9 |  | 36 | 3% |
-| Talent acquisition (`talent_acquisition`) | 560 | 22 | 1 | 583 | 43% |
-| Learning and organizational development (`learning_od`) | 92 | 2 |  | 94 | 7% |
-| HR systems and people analytics (`hris_analytics`) | 85 | 5 |  | 90 | 7% |
-| Payroll (`payroll`) | 31 |  |  | 31 | 2% |
-| HR operations and shared services (`hr_operations`) | 84 | 11 |  | 95 | 7% |
-| HR strategy and leadership (`hr_strategy`) | 22 | 6 |  | 28 | 2% |
-| Generalist and business partner (`generalist`) | 115 | 1 |  | 116 | 9% |
-| Unclassified (`unclassified`) | 30 | 43 |  | 73 | 5% |
-| **Total** | **1,155** | **189** | **1** | **1,345** | **100%** |
+| Military HR (`military_hr`) |  | 68 |  | 68 | 5% |
+| Labor relations (`labor_relations`) | 1 | 7 |  | 8 | 1% |
+| Employee relations (`employee_relations`) | 16 | 11 |  | 27 | 2% |
+| Compensation and classification (`compensation`) | 89 | 10 |  | 99 | 7% |
+| Benefits and leave (`benefits_leave`) | 30 | 10 |  | 40 | 3% |
+| Talent acquisition (`talent_acquisition`) | 567 | 22 | 1 | 590 | 43% |
+| Learning and organizational development (`learning_od`) | 90 | 4 |  | 94 | 7% |
+| HR systems and people analytics (`hris_analytics`) | 84 | 5 |  | 89 | 7% |
+| Payroll (`payroll`) | 29 |  |  | 29 | 2% |
+| HR operations and shared services (`hr_operations`) | 85 | 13 |  | 98 | 7% |
+| HR strategy and leadership (`hr_strategy`) | 20 | 8 |  | 28 | 2% |
+| Generalist and business partner (`generalist`) | 111 | 1 |  | 112 | 8% |
+| Unclassified (`unclassified`) | 30 | 47 |  | 77 | 6% |
+| **Total** | **1,152** | **206** | **1** | **1,359** | **100%** |
 
 Sector is read from the source for federal jobs. For every other listing it is guessed from the employer's name and defaults to corporate.
 
@@ -83,19 +83,19 @@ The five most common titles in each group, as the employers wrote them, with the
 
 | Sub-discipline | Listings | Different titles | Most common titles |
 |---|---:|---:|---|
-| Military HR | 69 | 40 | HUMAN RESOURCES ASSISTANT (MILITARY) (6); HUMAN RESOURCES ASSISTANT (MILITARY) (TITLE 32) (5); HR ASSISTANT (MILITARY) (TITLE 32) (4); Human Resources Assistant (Military/Office Automation) (4); HR SPEC (MILITARY) (3) |
-| Labor relations | 7 | 7 | Director Labor Relations (1); HR Specialist (ER/LR) (1); HUMAN RESOURCES SPECIALIST (EMPL REL/LABOR RELATIONS) (1); Human Resources Specialist (ER-LR) (1); HUMAN RESOURCES SPECIALIST (LABOR & EMPLOYEE RELATIONS)-DIRECT HIRE AUTHORITY (1) |
-| Employee relations | 23 | 15 | Human Resources Coordinator (Employee Relations) (3); Human Resources Specialist (Employee Relations) (3); Employee Relations Business Partner (2); HR Business Partner (Employee Relations) (2); Human Resources Specialist (2) |
-| Compensation and classification | 100 | 77 | Director, Compensation (4); Senior Global Compensation Consultant (4); Compensation Lead (3); Sales Compensation Analyst (3); Senior Compensation Analyst (3) |
-| Benefits and leave | 36 | 26 | Benefits Analyst (3); Benefits Specialist (3); Benefits Coordinator (2); Director Global Benefits (2); Global Benefits Analyst (2) |
-| Talent acquisition | 583 | 359 | Technical Recruiter (19); Recruiting Coordinator (15); Senior Technical Recruiter (13); Recruiter (11); Human Resources Specialist (Recruitment and Placement) (9) |
+| Military HR | 68 | 38 | HUMAN RESOURCES ASSISTANT (MILITARY) (6); HUMAN RESOURCES ASSISTANT (MILITARY) (TITLE 32) (5); HR ASSISTANT (MILITARY) (TITLE 32) (4); HUMAN RESOURCES SPECIALIST (MILITARY) (4); HR SPEC (MILITARY) (3) |
+| Labor relations | 8 | 8 | Director Labor Relations (1); HR Specialist (ER/LR) (1); HUMAN RESOURCES SPECIALIST (EMPL REL/LABOR RELATIONS) (1); Human Resources Specialist (Employee & Labor Relations) (1); Human Resources Specialist (ER-LR) (1) |
+| Employee relations | 27 | 18 | Human Resources Specialist (Employee Relations) (4); Human Resources Coordinator (Employee Relations) (3); Employee Relations Business Partner (2); HR Business Partner (Employee Relations) (2); Human Resources Specialist (2) |
+| Compensation and classification | 99 | 75 | Director, Compensation (4); HUMAN RESOURCES SPECIALIST (CLASSIFICATION) (4); Senior Global Compensation Consultant (4); Compensation Lead (3); Senior Compensation Analyst (3) |
+| Benefits and leave | 40 | 29 | Benefits Analyst (3); Benefits Specialist (3); Benefits Coordinator (2); Director Global Benefits (2); Global Benefits Analyst (2) |
+| Talent acquisition | 590 | 358 | Technical Recruiter (21); Recruiting Coordinator (17); Senior Technical Recruiter (14); Recruiter (12); Human Resources Specialist (Recruitment and Placement) (9) |
 | Learning and organizational development | 94 | 84 | Associate Instructional Designer (5); Instructional Designer (3); Vehicle Transporter Travel Trainer (3); Senior Manager Learning & Development (2); Training Lead (2) |
-| HR systems and people analytics | 90 | 72 | Sr. People Systems Analyst, Advanced Comp (5); People Research Scientist (4); Senior HRIS Analyst (4); Consultant - People Science (3); HR Projects Manager (2) |
-| Payroll | 31 | 23 | Payroll Specialist (5); Payroll Analyst (3); Payroll Manager (3); Director, Payroll (1); Global Head of Payroll (1) |
-| HR operations and shared services | 95 | 68 | HUMAN RESOURCES ASSISTANT (4); People Operations Associate (4); People Operations Coordinator (4); People Operations Specialist (4); HR Operations Specialist (3) |
-| HR strategy and leadership | 28 | 19 | Head of People (4); Director, People Business Partner – AMER Field Sales (3); Director, People Success (2); Human Resources Officer (2); People Strategy Manager (2) |
-| Generalist and business partner | 116 | 75 | Senior People Business Partner (11); People Partner (8); HR Business Partner (6); Senior People Partner (5); HR Generalist (4) |
-| Unclassified | 73 | 49 | Human Resources Specialist (12); Supervisory Human Resources Specialist (5); HR SPEC (3); Human Resources Specialist (NAF/Developmental) NF-03/04 (3); Senior Manager, M&A People Integration (3) |
+| HR systems and people analytics | 89 | 71 | Sr. People Systems Analyst, Advanced Comp (5); People Research Scientist (4); Senior HRIS Analyst (4); Consultant - People Science (3); HR Projects Manager (2) |
+| Payroll | 29 | 22 | Payroll Specialist (5); Payroll Manager (3); Payroll Analyst (2); Director, Payroll (1); Global Head of Payroll (1) |
+| HR operations and shared services | 98 | 71 | HUMAN RESOURCES ASSISTANT (5); People Operations Associate (4); People Operations Coordinator (4); HR Operations Specialist (3); People Operations Regional Manager (3) |
+| HR strategy and leadership | 28 | 21 | Head of People (4); Director, People Success (2); Human Resources Officer (2); People Strategy Manager (2); Sr. Business Analyst, Workforce Planning (Starlink) (2) |
+| Generalist and business partner | 112 | 72 | Senior People Business Partner (11); People Partner (8); HR Business Partner (6); Senior HR Business Partner (5); HR Generalist (4) |
+| Unclassified | 77 | 53 | Human Resources Specialist (12); Supervisory Human Resources Specialist (6); HR SPEC (3); Senior Manager, M&A People Integration (3); Staff People Program Manager, Production (3) |
 
 ### Role words
 
@@ -103,18 +103,18 @@ The role word is the part of the title that says what kind of job it is, most se
 
 | Role word | Listings | Share |
 |---|---:|---:|
-| chief | 5 | under 1% |
+| chief | 6 | under 1% |
 | vp | 3 | under 1% |
-| director | 81 | 6% |
-| manager | 188 | 14% |
-| business partner | 100 | 7% |
-| consultant | 81 | 6% |
+| director | 80 | 6% |
+| manager | 185 | 14% |
+| business partner | 97 | 7% |
+| consultant | 83 | 6% |
 | generalist | 17 | 1% |
-| analyst | 83 | 6% |
-| specialist | 539 | 40% |
-| coordinator | 74 | 6% |
-| assistant | 50 | 4% |
-| none in the title | 124 | 9% |
+| analyst | 81 | 6% |
+| specialist | 557 | 41% |
+| coordinator | 76 | 6% |
+| assistant | 52 | 4% |
+| none in the title | 122 | 9% |
 
 ### Levels
 
@@ -122,54 +122,54 @@ The role word is the part of the title that says what kind of job it is, most se
 |---|---:|---:|
 | intern | 12 | 1% |
 | associate | 22 | 2% |
-| senior | 319 | 24% |
+| senior | 316 | 23% |
 | lead | 85 | 6% |
 | principal | 22 | 2% |
-| a numeral (II, III, 2) | 6 | under 1% |
-| a government grade | 186 | 14% |
-| no level in the title | 690 | 51% |
+| a numeral (II, III, 2) | 5 | under 1% |
+| a government grade | 203 | 15% |
+| no level in the title | 691 | 51% |
 
-Federal listings by starting grade: GS-1 (1), GS-4 (6), GS-5 (12), GS-6 (6), GS-7 (19), GS-8 (3), GS-9 (39), GS-11 (18), GS-12 (12), GS-13 (18), GS-14 (14), GS-15 (4), other pay plans (34).
+Federal listings by starting grade: GS-1 (1), GS-4 (6), GS-5 (12), GS-6 (7), GS-7 (17), GS-8 (3), GS-9 (39), GS-11 (19), GS-12 (14), GS-13 (21), GS-14 (15), GS-15 (7), other pay plans (42).
 
 ### Where the jobs are
 
 | State | Listings | Share |
 |---|---:|---:|
-| California (CA) | 425 | 32% |
-| New York (NY) | 154 | 11% |
-| Texas (TX) | 86 | 6% |
-| Massachusetts (MA) | 76 | 6% |
-| Washington (WA) | 65 | 5% |
-| District of Columbia (DC) | 60 | 4% |
-| Virginia (VA) | 40 | 3% |
-| Illinois (IL) | 36 | 3% |
+| California (CA) | 420 | 31% |
+| New York (NY) | 153 | 11% |
+| Texas (TX) | 88 | 6% |
+| Massachusetts (MA) | 78 | 6% |
+| Washington (WA) | 64 | 5% |
+| District of Columbia (DC) | 63 | 5% |
+| Virginia (VA) | 42 | 3% |
+| Illinois (IL) | 38 | 3% |
 | Arizona (AZ) | 29 | 2% |
 | Colorado (CO) | 19 | 1% |
 | Ohio (OH) | 17 | 1% |
-| Georgia (GA) | 16 | 1% |
-| No state given (remote or location not stated) | 164 | 12% |
+| Georgia (GA) | 15 | 1% |
+| No state given (remote or location not stated) | 168 | 12% |
 
-Work arrangement, as the employer marked it: remote 154, hybrid 163, onsite 129, not stated 899.
+Work arrangement, as the employer marked it: remote 153, hybrid 160, onsite 128, not stated 918.
 
 ### Employers with the most listings
 
 | Employer | Listings |
 |---|---:|
-| Anduril | 121 |
+| Anduril | 120 |
 | SpaceX | 81 |
-| Army National Guard Units | 38 |
+| Army National Guard Units | 35 |
 | Harvey | 27 |
 | Carvana | 27 |
 | Brex | 23 |
+| OpenAI | 21 |
 | Datadog | 20 |
 | Air National Guard Units | 19 |
-| OpenAI | 19 |
-| Legora | 18 |
 | Crusoe | 18 |
+| Legora | 17 |
 | Accenture Federal Services | 16 |
 | CoreWeave | 15 |
+| MongoDB | 14 |
 | Rocket Lab | 14 |
-| Via | 14 |
 
 ### O\*NET-SOC occupation codes
 
@@ -177,48 +177,48 @@ The code names the occupation family, so listings can be joined to other O\*NET 
 
 | Code | Occupation | Listings |
 |---|---|---:|
-| 13-1071 | Human Resources Specialists | 732 |
-| 11-3121 | Human Resources Managers | 133 |
-| 15-1211 | Computer Systems Analysts | 90 |
-| 13-1141 | Compensation, Benefits, and Job Analysis Specialists | 86 |
-| none | Unclassified listings carry no code | 73 |
-| 13-1151 | Training and Development Specialists | 66 |
-| 11-3111 | Compensation and Benefits Managers | 50 |
-| 43-4161 | Human Resources Assistants, Except Payroll and Timekeeping | 50 |
-| 43-3051 | Payroll and Timekeeping Clerks | 31 |
-| 11-3131 | Training and Development Managers | 23 |
-| 13-1075 | Labor Relations Specialists | 6 |
+| 13-1071 | Human Resources Specialists | 741 |
+| 11-3121 | Human Resources Managers | 131 |
+| 13-1141 | Compensation, Benefits, and Job Analysis Specialists | 91 |
+| 15-1211 | Computer Systems Analysts | 89 |
+| none | Unclassified listings carry no code | 77 |
+| 13-1151 | Training and Development Specialists | 67 |
+| 43-4161 | Human Resources Assistants, Except Payroll and Timekeeping | 52 |
+| 11-3111 | Compensation and Benefits Managers | 48 |
+| 43-3051 | Payroll and Timekeeping Clerks | 29 |
+| 11-3131 | Training and Development Managers | 22 |
+| 13-1075 | Labor Relations Specialists | 7 |
 | 13-1111 | Management Analysts | 5 |
 
 ### Warning flags
 
 | Flag | Listings | What to check |
 |---|---:|---|
-| `filed_outside_hr` | 273 | The employer filed the job under another department (Finance, IT, Operations) |
-| `business_partner_range` | 113 | "Business Partner" ranges from a senior strategic advisor to a relabeled generalist |
+| `filed_outside_hr` | 268 | The employer filed the job under another department (Finance, IT, Operations) |
+| `business_partner_range` | 107 | "Business Partner" ranges from a senior strategic advisor to a relabeled generalist |
 | `talent_ambiguous` | 64 | "Talent" can mean recruiting or performance and development |
 | `hr_by_department_only` | 11 | The title names no HR function; the department and ad text do |
 | `head_of_people_startup` | 5 | At an early startup, "Head of People" can be a fairly junior first hire |
-| `hr_manager_scope_unknown` | 4 | "HR Manager" could be the only HR person or the manager of a team |
+| `hr_manager_scope_unknown` | 3 | "HR Manager" could be the only HR person or the manager of a team |
 
 ### How the listings were classified
 
 | Method | Listings | Share |
 |---|---:|---:|
-| By the title | 1,193 | 89% |
+| By the title | 1,203 | 89% |
 | By the ad text (title too generic) | 79 | 6% |
-| Not classified (title and ad text both too generic) | 73 | 5% |
+| Not classified (title and ad text both too generic) | 77 | 6% |
 
 ### Where the listings were read
 
 | Source | Listings | Share |
 |---|---:|---:|
-| Greenhouse company boards | 824 | 61% |
-| Ashby company boards | 285 | 21% |
-| USAJOBS (federal) | 189 | 14% |
-| Lever company boards | 47 | 3% |
+| Greenhouse company boards | 827 | 61% |
+| Ashby company boards | 283 | 21% |
+| USAJOBS (federal) | 206 | 15% |
+| Lever company boards | 43 | 3% |
 
-Left out of the list: 47,908 postings that are not HR jobs, 132 filed under an HR department but doing other work, 473 outside the United States, 0 past their close date, and 0 duplicates.
+Left out of the list: 47,866 postings that are not HR jobs, 136 filed under an HR department but doing other work, 475 outside the United States, 0 past their close date, and 0 duplicates.
 
 1 listings are carried forward from the last good read of a source that could not be read today.
 <!-- stats:end -->

@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-03",
+ "total": 1359,
+ "new_today": 57,
+ "baseline_run": false,
+ "by_sub_discipline": {
+  "military_hr": 68,
+  "labor_relations": 8,
+  "employee_relations": 27,
+  "compensation": 99,
+  "benefits_leave": 40,
+  "talent_acquisition": 590,
+  "learning_od": 94,
+  "hris_analytics": 89,
+  "payroll": 29,
+  "hr_operations": 98,
+  "hr_strategy": 28,
+  "generalist": 112,
+  "unclassified": 77
+ },
+ "by_sector": {
+  "corporate": 1152,
+  "federal": 206,
+  "healthcare": 1
+ },
+ "by_source": {
+  "greenhouse": 827,
+  "ashby": 283,
+  "usajobs": 206,
+  "lever": 43
+ },
+ "classified_by": {
+  "title": 1203,
+  "description": 79,
+  "none": 77
+ },
+ "sub_discipline_by_sector": {
+  "military_hr": {
+   "federal": 68
+  },
+  "labor_relations": {
+   "federal": 7,
+   "corporate": 1
+  },
+  "employee_relations": {
+   "federal": 11,
+   "corporate": 16
+  },
+  "compensation": {
+   "federal": 10,
+   "corporate": 89
+  },
+  "benefits_leave": {
+   "federal": 10,
+   "corporate": 30
+  },
+  "talent_acquisition": {
+   "federal": 22,
+   "corporate": 567,
+   "healthcare": 1
+  },
+  "learning_od": {
+   "federal": 4,
+   "corporate": 90
+  },
+  "hris_analytics": {
+   "corporate": 84,
+   "federal": 5
+  },
+  "payroll": {
+   "corporate": 29
+  },
+  "hr_operations": {
+   "federal": 13,
+   "corporate": 85
+  },
+  "hr_strategy": {
+   "federal": 8,
+   "corporate": 20
+  },
+  "generalist": {
+   "corporate": 111,
+   "federal": 1
+  },
+  "unclassified": {
+   "federal": 47,
+   "corporate": 30
+  }
+ },
+ "postings_read": 49835,
+ "dropped": {
+  "not_hr": 47866,
+  "hr_department_other_work": 136,
+  "outside_us": 475,
+  "duplicate": 0
+ },
+ "sources": {
+  "company boards (Greenhouse, Lever, Ashby)": "ok: 623 of 631 boards answered",
+  "USAJOBS (series 0201, 0203)": "ok: 211 postings",
+  "Adzuna (US, HR category)": "no key"
+ },
+ "carried_forward": 1,
+ "boards_failed": [
+  "ashby/bain-capital",
+  "ashby/cursor",
+  "ashby/trychroma",
+  "greenhouse/arkoselabs",
+  "greenhouse/thoughtworks",
+  "greenhouse/udemy",
+  "lever/latch",
+  "lever/metlife"
+ ]
+}
