@@ -1,6 +1,6 @@
-# HR jobs, 2026-12-18
+# HR jobs, 2026-12-19
 
-**1,391 open HR listings in the United States**, from 49,106 postings read. 59 are new today.
+**1,369 open HR listings in the United States**, from 49,004 postings read. 42 are new today.
 
 No ranking: listings are grouped by sub-discipline, newest first. The full list is [data/current/jobs.csv](../data/current/jobs.csv).
 
@@ -8,20 +8,21 @@ No ranking: listings are grouped by sub-discipline, newest first. The full list 
 
 | Sub-discipline | corporate | federal | healthcare | Total |
 |---|---:|---:|---:|---:|
-| military_hr |  | 80 |  | 80 |
-| labor_relations | 1 | 4 |  | 5 |
-| employee_relations | 21 | 11 |  | 32 |
-| compensation | 86 | 15 |  | 101 |
-| benefits_leave | 23 | 11 |  | 34 |
-| talent_acquisition | 572 | 25 | 1 | 598 |
-| learning_od | 89 | 4 |  | 93 |
-| hris_analytics | 94 | 6 |  | 100 |
-| payroll | 33 | 1 |  | 34 |
-| hr_operations | 75 | 15 |  | 90 |
+| military_hr |  | 74 |  | 74 |
+| labor_relations | 1 | 5 |  | 6 |
+| employee_relations | 22 | 9 |  | 31 |
+| eeo | 3 |  |  | 3 |
+| compensation | 87 | 14 |  | 101 |
+| benefits_leave | 21 | 7 |  | 28 |
+| talent_acquisition | 569 | 22 | 1 | 592 |
+| learning_od | 90 | 4 |  | 94 |
+| hris_analytics | 91 | 4 |  | 95 |
+| payroll | 32 | 2 |  | 34 |
+| hr_operations | 75 | 14 |  | 89 |
 | hr_strategy | 23 | 10 |  | 33 |
-| generalist | 117 | 1 |  | 118 |
+| generalist | 115 | 1 |  | 116 |
 | unclassified | 26 | 47 |  | 73 |
-| **Total** | **1160** | **230** | **1** | **1391** |
+| **Total** | **1155** | **213** | **1** | **1369** |
 
 Sector is read from the source (federal) or guessed from the employer's name; everything else defaults to corporate.
 
@@ -29,7 +30,7 @@ Sector is read from the source (federal) or guessed from the employer's name; ev
 
 | Method | Listings |
 |---|---:|
-| By the title | 1246 |
+| By the title | 1224 |
 | Not classified (title and ad text both too generic) | 73 |
 | By the ad text (title too generic) | 72 |
 
@@ -38,10 +39,10 @@ Sector is read from the source (federal) or guessed from the employer's name; ev
 | Source | Result |
 |---|---|
 | company boards (Greenhouse, Lever, Ashby) | ok: 618 of 631 boards answered |
-| USAJOBS (series 0201, 0203) | ok: 242 postings |
+| USAJOBS (series 0201, 0203) | ok: 221 postings |
 | Adzuna (US, HR category) | no key |
 
-Left out: 47,133 postings that are not HR jobs, 146 filed under an HR department but doing other work (assistants, office staff, interns for other teams), 441 outside the United States, 0 past their close date, 0 duplicates.
+Left out: 47,050 postings that are not HR jobs, 146 filed under an HR department but doing other work (assistants, office staff, interns for other teams), 444 outside the United States, 0 past their close date, 0 duplicates.
 
 5 listings are carried forward from the last successful read of a source that could not be read today.
 
@@ -49,94 +50,83 @@ Left out: 47,133 postings that are not HR jobs, 146 filed under an HR department
 
 ## New today
 
-### military_hr (10)
+### military_hr (6)
 
-- [SUPERVISORY HUMAN RESOURCES ASSISTANT (MILITARY/OA)](https://www.usajobs.gov:443/job/897213600), Air Education and Training Command. Lackland AFB, TX · GS-8 · USD 56,703-73,711 per year · posted 2026-12-18 · closes 2026-12-28
-- [HUMAN RESOURCES ASSISTANT (MILITARY) (TITLE 5)](https://www.usajobs.gov:443/job/897041700), Army National Guard Units. Springfield, IL · GS-5 to GS-7 · USD 40,736-65,599 per year · posted 2026-12-18 · closes 2027-12-17
-- [HUMAN RESOURCES ASSISTANT (MILITARY/OFFICE AUTOMATION)](https://www.usajobs.gov:443/job/897134100), U.S. Marine Corps. Albany, NY · GS-7 · USD 52,059-67,678 per year · posted 2026-12-18 · closes 2026-12-22
-- [HUMAN RESOURCES SPECIALIST (MILITARY) (Title 32)](https://www.usajobs.gov:443/job/897067500), Air National Guard Units. Fort Smith, AR · GS-9 · USD 61,722-80,243 per year · posted 2026-12-17 · closes 2027-01-01
-- [HUMAN RESOURCES ASSISTANT (MILITARY) (T32)](https://www.usajobs.gov:443/job/897100700), Army National Guard Units. Montgomery, AL · GS-7 · USD 50,460-65,599 per year · posted 2026-12-17 · closes 2027-01-16
-- [SUPV HR SPEC (MIL)](https://www.usajobs.gov:443/job/890912900), Army National Guard Units. Buckley AFB, CO · GS-11 · USD 83,265-108,251 per year · posted 2026-12-17 · closes 2026-12-31
-- [LEAD HUMAN RESOURCES ASSISTANT (MIL)](https://www.usajobs.gov:443/job/897033200), Bureau of Naval Personnel. Millington, TN · GS-6 · USD 45,409-59,031 per year · posted 2026-12-17 · closes 2026-12-21
-- [Supervisory Human Resources Specialist (Military)](https://www.usajobs.gov:443/job/897187600), Defense Logistics Agency. Fort Belvoir, VA · GS-14 · USD 143,913-187,093 per year · posted 2026-12-17 · closes 2026-12-25
-- [Human Resources Assistant (Military/Employee Benefits)](https://www.usajobs.gov:443/job/897044000), United States Army Installation Management Command. Fort Huachuca, AZ · GS-5 to GS-6 · USD 41,508-60,151 per year · posted 2026-12-17 · closes 2026-12-22
-- [HUMAN RESOURCES SPECIALIST (MILITARY/ INFO SYS)](https://www.usajobs.gov:443/job/897075900), United States Space Force. Buckley AFB, CO · GS-12 · USD 99,800-129,742 per year · posted 2026-12-17 · closes 2026-12-23
+- [Human Resources Assistant (Military/Office Automation)](https://www.usajobs.gov:443/job/897234400), U.S. Military Entrance Processing Command. Pearl Harbor, HI · GS-5 · USD 42,528-55,287 per year · posted 2026-12-19 · closes 2026-12-23
+- [HUMAN RESOURCES ASSISTANT (MILITARY/OA)](https://www.usajobs.gov:443/job/897354700), Air Mobility Command. McGuire AFB, NJ · GS-5 · USD 48,005-62,407 per year · posted 2026-12-18 · closes 2026-12-29
+- [HR SPEC (MILITARY) (Title 32) (Indefinite)](https://www.usajobs.gov:443/job/897332800), Army National Guard Units. Richmond, VA · GS-9 · USD 64,475-83,822 per year · posted 2026-12-18 · closes 2027-01-01
+- [TITLE 32 HR ASST (MIL) (MI G1)](https://www.usajobs.gov:443/job/897262300), Army National Guard Units. Lansing, MI · GS-7 · USD 55,658-72,358 per year · posted 2026-12-18 · closes 2027-01-07
+- [HUMAN RESOURCES SPECIALIST (MILITARY)](https://www.usajobs.gov:443/job/897399200), Headquarters, Air Force Reserve Command. Charleston AFB, SC · GS-9 · USD 61,722-80,243 per year · posted 2026-12-18 · closes 2026-12-28
+- [Supervisory Human Resources Specialist (Military)](https://www.usajobs.gov:443/job/897301800), US ARMY HUMAN RESOURCES COMMAND (DRU). Fort Knox, KY · GS-15 · USD 147,945-192,331 per year · posted 2026-12-18 · closes 2026-12-28
 
-### employee_relations (2)
+### labor_relations (1)
 
-- [HUMAN RESOURCES SPECIALIST (EMPLOYEE RELATIONS)](https://www.usajobs.gov:443/job/897104500), Department of the Air Force Headquarters. Lackland AFB, TX · GG-9 to GG-12 · USD 62,629-118,072 per year · posted 2026-12-18 · closes 2026-12-28
-- [Employee Relations Business Partner](https://job-boards.greenhouse.io/boxinc/jobs/8439754), Box. Chicago, IL · posted 2026-12-07
+- [Human Resources Specialist (Employee & Labor Relations)](https://www.usajobs.gov:443/job/897240900), Citizenship and Immigration Services. Aliso Viejo, CA · GS-9 to GS-12 · USD 52,727-99,404 per year · posted 2026-12-18 · closes 2026-12-28
 
-### compensation (8)
+### employee_relations (1)
 
-- [HUMAN RESOURCES SPECIALIST (CLASSIFICATION)](https://www.usajobs.gov:443/job/897074200), Air Force Personnel Center. Randolph AFB, TX · GS-12 · USD 90,823-118,072 per year · posted 2026-12-18 · closes 2026-12-24
-- [Human Resources Specialist (Classification)](https://www.usajobs.gov:443/job/896874700), Department of Energy Headquarters. Folsom, CA · GS-11 to GS-13 · USD 71,678-154,280 per year · posted 2026-12-18 · closes 2027-01-06
-- [Human Resources Specialist (Classification)](https://www.usajobs.gov:443/job/897101300), US Army Civilian Human Resources Agency. Rock Island, IL · GS-12 · USD 90,823-121,511 per year · posted 2026-12-18 · closes 2026-12-28
-- [Director, Total Rewards](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8987714002), Adaptive Biotechnologies. Seattle, WA · posted 2026-12-17
-- [Director of Compensation Partners](https://boards.greenhouse.io/andurilindustries/jobs/5330553007?gh_jid=5330553007), Anduril. Washington, DC · posted 2026-12-17
-- [Director of Compensation Partners](https://boards.greenhouse.io/andurilindustries/jobs/5330556007?gh_jid=5330556007), Anduril. Boston, MA · posted 2026-12-17
-- [Director of Compensation Partners](https://boards.greenhouse.io/andurilindustries/jobs/5330555007?gh_jid=5330555007), Anduril. Costa Mesa, CA · posted 2026-12-17
-- [Intern, Total Rewards](https://job-boards.greenhouse.io/planetlabs/jobs/8460944), Planet Labs. San Francisco, CA · intern · posted 2026-12-17
+- [Employee Relations Associate](https://coreweave.com/careers/job?4737391006&board=coreweave&gh_jid=4737391006), CoreWeave. New York, NY · associate · posted 2026-12-18
 
-### benefits_leave (3)
+### eeo (3)
 
-- [HR Specialist (Benefits Officer)](https://www.usajobs.gov:443/job/897162300), Office of the Secretary of Health and Human Services. Atlanta, GA · GS-14 · USD 133,007-172,915 per year · posted 2026-12-17 · closes 2026-12-21
-- [Benefits Analyst - AMS](https://job-boards.greenhouse.io/zscaler/jobs/5326564007), Zscaler. Remote - USA (remote) · posted 2026-12-17
-- [Supervisory Human Resources Specialist (Employee Benefits)](https://www.usajobs.gov:443/job/895985200), Department of State Headquarters. Washington, DC · GS-14 · USD 143,913-187,093 per year · posted 2026-12-10 · closes 2026-12-22
+- [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974434002), GitLab. Remote (remote) · posted 2026-12-18
+- [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8974387002), GitLab. Remote (remote) · posted 2026-12-18
+- [Community & Belonging Partner](https://job-boards.greenhouse.io/gitlab/jobs/8976375002), GitLab. Remote (remote) · posted 2026-12-18
 
-### talent_acquisition (6)
+### compensation (3)
 
-- [HUMAN RESOURCES SPECIALIST (RECRUITMENT/PLACEMENT)](https://www.usajobs.gov:443/job/896994300), Naval Education and Training Command. Naval Air Station Pensacola, FL · GS-12 · USD 89,508-116,362 per year · posted 2026-12-18 · closes 2026-12-23
-- [Talent Experience Manager – Product & Technology, North America](https://jobs.ashbyhq.com/xero/33a0b2e1-5869-448e-92b7-79af5fb3d218), Xero. San Mateo, CA (hybrid) · posted 2026-12-18
-- [GTM Recruiter](https://jobs.ashbyhq.com/ElevenLabs/9d13a6ac-6dfc-4bd1-bd81-d341b576c44e), ElevenLabs. New York City, NY · posted 2026-12-17
-- [Recruiter](https://lattice.com/job?gh_jid=8987615002), Lattice. Remote - U.S. (remote) · posted 2026-12-17
-- [Technical Recruiter](https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458), Samsara. CA (remote) · posted 2026-12-17
-- [Human Resources Specialist (Recruitment and Placement)](https://www.usajobs.gov:443/job/897212100), US Army Civilian Human Resources Agency. Mobile, AL · GS-12 · USD 89,508-116,362 per year · posted 2026-12-17 · closes 2026-12-21
+- [Senior Director, Global Total Rewards and Benefits](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8992686002), ChargePoint. US-CA-Campbell-254 · senior · posted 2026-12-18
+- [Senior Sales Compensation Analyst](https://jobs.ashbyhq.com/handshake/95aa22a9-aab6-4bed-a424-0986950b58a8), Handshake. San Francisco, CA · senior · USD 120,000-145,000 per year · posted 2026-12-18
+- [Senior Compensation Analyst](https://careers.nebius.com/?gh_jid=4979587101), Nebius. United States · senior · posted 2026-09-17
 
-### learning_od (4)
+### talent_acquisition (16)
 
-- [Intern, Human Resources & Tech Enablement](https://job-boards.greenhouse.io/planetlabs/jobs/8460762), Planet Labs. San Francisco, CA · intern · posted 2026-12-17
-- [Intern, Talent Management & Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869), Planet Labs. San Francisco, CA · intern · posted 2026-12-17
-- [Training Coordinator](https://job-boards.eu.greenhouse.io/shipmonk/jobs/5079692101), ShipMonk. Louisville, KY · posted 2026-12-17
-- [Human Resources Specialist (Human Resource Development)](https://www.usajobs.gov:443/job/897176500), US Army Civilian Human Resources Agency. Redstone Arsenal, AL · GS-12 · USD 89,508-133,142 per year · posted 2026-12-17 · closes 2026-12-21
+- [Executive Recruiter, AMER](https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee), OpenAI. San Francisco, CA (hybrid) · USD 216,000-295,000 per year · posted 2026-12-19
+- [Director of Talent Acquisition, Production Site Operations](https://boards.greenhouse.io/andurilindustries/jobs/5331739007?gh_jid=5331739007), Anduril. Ashville, OH · posted 2026-12-18
+- [Director of Talent Acquisition, Production Site Operations](https://boards.greenhouse.io/andurilindustries/jobs/5331743007?gh_jid=5331743007), Anduril. Remote (remote) · posted 2026-12-18
+- [Director of Talent Acquisition, Production Site Operations](https://boards.greenhouse.io/andurilindustries/jobs/5331703007?gh_jid=5331703007), Anduril. Costa Mesa, CA · posted 2026-12-18
+- [Recruiter, Public Sector](https://job-boards.greenhouse.io/anthropic/jobs/5512147008), Anthropic. Washington, DC · posted 2026-12-18
+- [Senior Talent Acquisition Partner](https://job-boards.greenhouse.io/appian/jobs/8501594), Appian. McLean, VA · senior · posted 2026-12-18
+- [Talent Acquisition Partner](https://boards.greenhouse.io/apptronik/jobs/6301354004?gh_jid=6301354004), Apptronik. Austin, TX · posted 2026-12-18
+- [Director of Recruiting Operations Consulting](https://jobs.ashbyhq.com/Ashby/2a405d8b-11e8-4337-878a-d11e8ef002c7), Ashby. United States; Canada (remote) · USD 175,000-235,750 per year · posted 2026-12-18
+- [University / Early Talent Recruiter](https://boards.greenhouse.io/cloudflare/jobs/8499944?gh_jid=8499944), Cloudflare. Hybrid (hybrid) · posted 2026-12-18
+- [Human Resources Specialist (Recruitment & Placement)](https://www.usajobs.gov:443/job/897327000), Defense Logistics Agency. Whitehall, OH · GS-7 · USD 52,654-68,452 per year · posted 2026-12-18 · closes 2026-12-27
+- [Supervisory Human Resources Specialist](https://www.usajobs.gov:443/job/897381700), Defense Logistics Agency. Whitehall, OH · GS-14 · USD 131,245-187,093 per year · posted 2026-12-18 · closes 2026-12-25
+- [Human Resources Specialist](https://www.usajobs.gov:443/job/897383400), Office of the Inspector General. Arlington, VA · GS-9 to GS-11 · USD 70,623-111,087 per year · posted 2026-12-18 · closes 2026-12-23
+- [Sr. Technical Recruiter](https://jobs.ashbyhq.com/Perplexity/cb38c5e7-b3ec-449c-ab4b-b749cc735863), Perplexity. New York City, NY · senior · USD 165,000-200,000 per year · posted 2026-12-18
+- [Talent Acquisition Partner - Contractor](https://job-boards.greenhouse.io/eikontherapeutics/jobs/5313663007), Eikon Therapeutics. Remote (remote) · posted 2026-12-03
+- [Recruiting Coordinator](https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301), Cloudflare. Hybrid (hybrid) · posted 2026-11-11
+- [Recruiting Coordinator (Contractor)](https://boards.greenhouse.io/andurilindustries/jobs/5203467007?gh_jid=5203467007), Anduril. Boston, MA · posted 2026-08-04
+
+### learning_od (1)
+
+- [Service Operations Trainer (Automotive Aftersales)](https://lucidmotors.com/careers/search/5206328007?gh_jid=5206328007), Lucid Motors. Fremont, CA · posted 2026-08-07
 
 ### hris_analytics (1)
 
-- [Workday Integrations Engineer](https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e), OpenAI. San Francisco, CA (onsite) · USD 270,000-300,000 per year · posted 2026-12-18
+- [HRIS Generalist](https://jobs.lever.co/jamcity/d514ca9e-a3bb-45fc-8de1-74c873cba180), Jam City. Culver City, CA (onsite) · USD 80,000-100,000 per year · posted 2026-12-19
 
-### payroll (3)
+### payroll (2)
 
-- [Manager, Payroll Operations](https://boards.greenhouse.io/justworks/jobs/8499487?gh_jid=8499487), Justworks. Tampa, FL · posted 2026-12-17
-- [Manager, Payroll Operations](https://boards.greenhouse.io/justworks/jobs/8494913?gh_jid=8494913), Justworks. New York, NY · posted 2026-12-17
-- [Payroll Specialist (France)](https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2), Oyster. EMEA; Budapest, Hungary; Lisbon, Portugal; Bratislava, Slovakia; +2 more (remote) · posted 2026-12-17
+- [Human Resources Specialist (INFO SYS)](https://www.usajobs.gov:443/job/897257000), Foreign Agricultural Service. Minneapolis, MN · GS-12 to GS-13 · USD 90,968-140,627 per year · posted 2026-12-18 · closes 2026-12-30
+- [Customer Support Advocate, Payroll](https://boards.greenhouse.io/justworks/jobs/8359117?gh_jid=8359117), Justworks. New York, NY · posted 2026-12-18
 
-### hr_operations (7)
+### hr_operations (2)
 
-- [Head of Employee Experience & Programs](https://jobs.ashbyhq.com/baseten/e84d10d4-239e-4024-9ef3-e9a38c452c75), Baseten. San Francisco, CA (hybrid) · USD 230,000-300,000 per year · posted 2026-12-17
-- [Human Resources Specialist (Personnel Actions Specialist)](https://www.usajobs.gov:443/job/897207800), Bureau of Prisons/Federal Prison System. Aurora, CO · GS-5 to GS-7 · USD 41,400-82,758 per year · posted 2026-12-17 · closes 2026-12-28
-- [HUMAN RESOURCES ASSISTANT](https://www.usajobs.gov:443/job/897080500), Headquarters, Air Force Reserve Command. Westover Air Reserve Base, MA · GS-7 · USD 56,934-74,016 per year · posted 2026-12-17 · closes 2026-12-23
-- [Intern, Employee Experience](https://job-boards.greenhouse.io/planetlabs/jobs/8458605), Planet Labs. San Francisco, CA · intern · posted 2026-12-17
-- [People Operations Manager](https://jobs.ashbyhq.com/saronic/f8b0eb49-b24a-48b9-b051-a82829180573), Saronic. Austin, TX (onsite) · posted 2026-12-17
-- [Human Resources Assistant (Lead), GS-0203-08](https://www.usajobs.gov:443/job/897174200), U.S. Coast Guard. Baltimore, MD · GS-8 · USD 63,940-83,119 per year · posted 2026-12-17 · closes 2026-12-30
-- [Human Resources Assistant (NAF/Developmental) NF-02/03](https://www.usajobs.gov:443/job/897154500), US Army Civilian Human Resources Agency. Wheeler Army Airfield, HI · NF-2 to NF-3 · USD 38,004-58,341 per year · posted 2026-12-17 · closes 2026-12-28
+- [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912), Coinbase. Remote - USA (remote) · associate · posted 2026-12-18
+- [HUMAN RESOURCES TECHNICIAN NF3*](https://www.usajobs.gov:443/job/897383800), U.S. Marine Corps. Quantico, VA · NF-03 · USD 50,000-60,900 per year · posted 2026-12-18 · closes 2027-01-03
 
-### generalist (4)
+### hr_strategy (1)
 
-- [People Partner, Marketing](https://job-boards.greenhouse.io/boxinc/jobs/8488413), Box. Redwood City, CA · posted 2026-12-17
-- [People Partner](https://jobs.ashbyhq.com/Etched/db7e4382-48df-46f9-b71a-39677242ff4c), Etched. San Jose, CA (onsite) · posted 2026-12-17
-- [Principal People Business Partner](https://www.okta.com/company/careers/job-listing/?gh_jid=8465834), Okta. San Francisco, CA · principal · posted 2026-12-09
-- [Principal People Business Partner](https://www.okta.com/company/careers/job-listing/?gh_jid=8470500), Okta. Chicago, IL · principal · posted 2026-12-09
+- [Head of People](https://jobs.ashbyhq.com/vastai/ce3f17d6-2113-4c4f-9348-523589ceb162), Vast.ai. Los Angeles, CA (onsite) · posted 2026-12-19
 
-### unclassified (11)
+### generalist (1)
 
-- [Director Office of Human Capital Services](https://www.usajobs.gov:443/job/896214300), National Oceanic and Atmospheric Administration. Silver Spring, MD · ES-00 · USD 151,661-228,000 per year · posted 2026-12-18 · closes 2027-01-01
-- [Supervisory HR Specialist](https://www.usajobs.gov:443/job/897229400), Office of the Secretary of Health and Human Services. Salt Lake City, UT · GS-14 · USD 107,446-139,684 per year · posted 2026-12-18 · closes 2026-12-22
-- [Supervisory HR Specialist](https://www.usajobs.gov:443/job/897228500), Office of the Secretary of Health and Human Services. Salt Lake City, UT · GS-15 · USD 126,384-164,301 per year · posted 2026-12-18 · closes 2026-12-22
-- [Supervisory HR Specialist (Branch Chief)](https://www.usajobs.gov:443/job/897226700), Office of the Secretary of Health and Human Services. Salt Lake City, UT · GS-14 · USD 107,446-139,684 per year · posted 2026-12-18 · closes 2026-12-22
-- [Human Resources Specialist](https://www.usajobs.gov:443/job/897196100), Transportation Security Administration. Glen Burnie, MD · SV-G · USD 85,447-111,087 per year · posted 2026-12-18 · closes 2026-12-28
-- [Supervisory Human Resources Specialist](https://www.usajobs.gov:443/job/897221800), Veterans Benefits Administration. Des Moines, IA · GS-14 · USD 126,797-164,841 per year · posted 2026-12-18 · closes 2026-12-28
-- [Human Resources Specialist](https://www.usajobs.gov:443/job/897037800), Environmental Protection Agency. Durham, NC · GS-14 · USD 131,342-170,750 per year · posted 2026-12-17 · closes 2026-12-21
-- [Human Resources Specialist](https://www.usajobs.gov:443/job/897173400), Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys. Fresno, CA · GS-9 · USD 62,033-80,648 per year · posted 2026-12-17 · closes 2027-01-08
-- [Senior Human Resources Specialist](https://www.usajobs.gov:443/job/896890600), Food and Drug Administration. Silver Spring, MD · AD-00 · USD 143,913-197,200 per year · posted 2026-12-17 · closes 2026-12-31
-- [Supervisory Human Resources Specialist (Technical Review)](https://www.usajobs.gov:443/job/897076300), Office of the Chief Human Capital Officer. Washington, DC · GS-14 · USD 125,776-163,514 per year · posted 2026-12-17 · closes 2026-12-22
-- [Supervisory Human Resources Specialist](https://www.usajobs.gov:443/job/897172000), Personnel Readiness Management Agency. Alexandria, VA · GS-15 · USD 169,279-197,200 per year · posted 2026-12-17 · closes 2026-12-25
+- [HR Business Partner](https://job-boards.greenhouse.io/natera/jobs/6229646004), Natera. Austin, TX · posted 2026-10-20
+
+### unclassified (4)
+
+- [HUMAN RESOURCES SPECIALIST](https://www.usajobs.gov:443/job/897383000), Air Mobility Command. Scott AFB, IL · GS-12 · USD 91,779-119,315 per year · posted 2026-12-18 · closes 2026-12-28
+- [HUMAN RESOURCES SPECIALIST](https://www.usajobs.gov:443/job/897376200), Air Mobility Command. Scott AFB, IL · GS-13 · USD 109,137-141,880 per year · posted 2026-12-18 · closes 2026-12-28
+- [Supervisory Human Resources Specialist](https://www.usajobs.gov:443/job/897361900), Department of State Headquarters. Washington, DC · GS-15 · USD 169,279-197,200 per year · posted 2026-12-18 · closes 2027-01-05
+- [DIRECTOR DEFENSE CIVILIAN PERSONNEL ADVISORY SERVICE](https://www.usajobs.gov:443/job/897245200), Personnel Readiness Management Agency. Alexandria, VA · ES-00 · USD 186,207-219,000 per year · posted 2026-12-18 · closes 2027-01-11
