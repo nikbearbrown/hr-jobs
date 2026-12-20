@@ -12,8 +12,8 @@ sub-discipline, and adds notes about its title. It does not rank anything.
   the sources, the rules) and [docs/hr-job-titles.md](docs/hr-job-titles.md) (what HR titles mean).
 
 <!-- headline:start -->
-**On 2026-12-19 the list holds 1,369 open HR listings** from 322 employers in 49 states and territories (1,155 corporate, 213 federal, 1 healthcare). The daily run read 49,004 postings to find them.
-The largest group is talent acquisition (592 listings, 43%). The classifier placed 1,296 listings and left 73 unclassified for a person to look at.
+**On 2026-12-20 the list holds 1,367 open HR listings** from 322 employers in 49 states and territories (1,155 corporate, 211 federal, 1 healthcare). The daily run read 48,982 postings to find them.
+The largest group is talent acquisition (592 listings, 43%). The classifier placed 1,294 listings and left 73 unclassified for a person to look at.
 <!-- headline:end -->
 
 **What it does not cover yet.** Only two kinds of source are being read: company job boards (mostly technology
@@ -39,20 +39,20 @@ A server reads the sources every day at 05:30 UTC, rewrites the list, and rewrit
 ## What is in the list
 
 <!-- stats:start -->
-Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-19**. The daily run rewrites this section, so it always describes the list as it is now.
+Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-20**. The daily run rewrites this section, so it always describes the list as it is now.
 
 ### At a glance
 
 | Measure | Count |
 |---|---:|
-| Open HR listings | 1,369 |
+| Open HR listings | 1,367 |
 | Employers | 322 |
 | States and territories with a listing | 49 |
-| Postings read to find them | 49,004 |
-| New since the previous run | 42 |
+| Postings read to find them | 48,982 |
+| New since the previous run | 0 |
 | Posted in the last 7 days | 232 (17%) |
-| Posted in the last 30 days | 626 (46%) |
-| Listings that state a salary | 395 (29%) |
+| Posted in the last 30 days | 613 (45%) |
+| Listings that state a salary | 393 (29%) |
 | Listings marked remote | 148 (11%) |
 | Listings marked hybrid | 157 (11%) |
 
@@ -60,7 +60,7 @@ Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-19**. T
 
 | Sub-discipline | Corporate | Federal | Healthcare | Total | Share |
 |---|---:|---:|---:|---:|---:|
-| Military HR (`military_hr`) |  | 74 |  | 74 | 5% |
+| Military HR (`military_hr`) |  | 72 |  | 72 | 5% |
 | Labor relations (`labor_relations`) | 1 | 5 |  | 6 | under 1% |
 | Employee relations (`employee_relations`) | 22 | 9 |  | 31 | 2% |
 | EEO, compliance and inclusion (`eeo`) | 3 |  |  | 3 | under 1% |
@@ -74,7 +74,7 @@ Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-19**. T
 | HR strategy and leadership (`hr_strategy`) | 23 | 10 |  | 33 | 2% |
 | Generalist and business partner (`generalist`) | 115 | 1 |  | 116 | 8% |
 | Unclassified (`unclassified`) | 26 | 47 |  | 73 | 5% |
-| **Total** | **1,155** | **213** | **1** | **1,369** | **100%** |
+| **Total** | **1,155** | **211** | **1** | **1,367** | **100%** |
 
 Sector is read from the source for federal jobs. For every other listing it is guessed from the employer's name and defaults to corporate.
 
@@ -84,7 +84,7 @@ The five most common titles in each group, as the employers wrote them, with the
 
 | Sub-discipline | Listings | Different titles | Most common titles |
 |---|---:|---:|---|
-| Military HR | 74 | 38 | HUMAN RESOURCES SPECIALIST (MILITARY) (6); HUMAN RESOURCES ASSISTANT (MILITARY) (TITLE 32) (5); HUMAN RESOURCES SPECIALIST (MILITARY) (Title 32) (5); HUMAN RESOURCES ASSISTANT (MILITARY) (4); HUMAN RESOURCES ASSISTANT (MILITARY) (T32) (4) |
+| Military HR | 72 | 37 | HUMAN RESOURCES SPECIALIST (MILITARY) (6); HUMAN RESOURCES ASSISTANT (MILITARY) (TITLE 32) (5); HUMAN RESOURCES SPECIALIST (MILITARY) (Title 32) (5); HUMAN RESOURCES ASSISTANT (MILITARY) (T32) (4); HUMAN RESOURCES ASSISTANT (MILITARY/OFFICE AUTOMATION) (4) |
 | Labor relations | 6 | 6 | Director Labor Relations (1); HUMAN RESOURCES SPECIALIST (EMPL REL/LABOR REL) (1); Human Resources Specialist (Employee & Labor Relations) (1); HUMAN RESOURCES SPECIALIST (LABOR & EMPLOYEE RELATIONS) (1); Human Resources Specialist (Labor Relations Officer)- Direct Hire Authority (1) |
 | Employee relations | 31 | 21 | Employee Relations Business Partner (3); Employee Relations Partner (3); HUMAN RESOURCES SPECIALIST (EMPLOYEE RELATIONS) (3); Employee Relations Specialist (2); HR Business Partner (Employee Relations) (2) |
 | EEO, compliance and inclusion | 3 | 1 | Community & Belonging Partner (3) |
@@ -115,8 +115,8 @@ The role word is the part of the title that says what kind of job it is, most se
 | analyst | 74 | 5% |
 | specialist | 569 | 42% |
 | coordinator | 67 | 5% |
-| assistant | 55 | 4% |
-| none in the title | 118 | 9% |
+| assistant | 54 | 4% |
+| none in the title | 117 | 9% |
 
 ### Levels
 
@@ -128,10 +128,10 @@ The role word is the part of the title that says what kind of job it is, most se
 | lead | 83 | 6% |
 | principal | 21 | 2% |
 | a numeral (II, III, 2) | 5 | under 1% |
-| a government grade | 210 | 15% |
+| a government grade | 208 | 15% |
 | no level in the title | 697 | 51% |
 
-Federal listings by starting grade: GS-1 (1), GS-4 (3), GS-5 (17), GS-6 (6), GS-7 (35), GS-8 (3), GS-9 (36), GS-11 (13), GS-12 (17), GS-13 (16), GS-14 (19), GS-15 (10), other pay plans (34).
+Federal listings by starting grade: GS-1 (1), GS-4 (3), GS-5 (17), GS-6 (6), GS-7 (34), GS-8 (3), GS-9 (35), GS-11 (13), GS-12 (17), GS-13 (16), GS-14 (19), GS-15 (10), other pay plans (34).
 
 ### Where the jobs are
 
@@ -144,14 +144,14 @@ Federal listings by starting grade: GS-1 (1), GS-4 (3), GS-5 (17), GS-6 (6), GS-
 | Washington (WA) | 61 | 4% |
 | District of Columbia (DC) | 55 | 4% |
 | Illinois (IL) | 42 | 3% |
-| Virginia (VA) | 40 | 3% |
+| Virginia (VA) | 39 | 3% |
 | Colorado (CO) | 26 | 2% |
 | Georgia (GA) | 25 | 2% |
 | Arizona (AZ) | 24 | 2% |
 | Ohio (OH) | 23 | 2% |
 | No state given (remote or location not stated) | 167 | 12% |
 
-Work arrangement, as the employer marked it: remote 148, hybrid 157, onsite 114, not stated 950.
+Work arrangement, as the employer marked it: remote 148, hybrid 157, onsite 114, not stated 948.
 
 ### Employers with the most listings
 
@@ -159,7 +159,7 @@ Work arrangement, as the employer marked it: remote 148, hybrid 157, onsite 114,
 |---|---:|
 | Anduril | 134 |
 | SpaceX | 101 |
-| Army National Guard Units | 39 |
+| Army National Guard Units | 38 |
 | Carvana | 27 |
 | OpenAI | 25 |
 | Harvey | 24 |
@@ -179,13 +179,13 @@ The code names the occupation family, so listings can be joined to other O\*NET 
 
 | Code | Occupation | Listings |
 |---|---|---:|
-| 13-1071 | Human Resources Specialists | 748 |
+| 13-1071 | Human Resources Specialists | 747 |
 | 11-3121 | Human Resources Managers | 139 |
 | 15-1211 | Computer Systems Analysts | 95 |
 | 13-1141 | Compensation, Benefits, and Job Analysis Specialists | 84 |
 | none | Unclassified listings carry no code | 73 |
 | 13-1151 | Training and Development Specialists | 63 |
-| 43-4161 | Human Resources Assistants, Except Payroll and Timekeeping | 49 |
+| 43-4161 | Human Resources Assistants, Except Payroll and Timekeeping | 48 |
 | 11-3111 | Compensation and Benefits Managers | 45 |
 | 43-3051 | Payroll and Timekeeping Clerks | 34 |
 | 11-3131 | Training and Development Managers | 23 |
@@ -208,7 +208,7 @@ The code names the occupation family, so listings can be joined to other O\*NET 
 
 | Method | Listings | Share |
 |---|---:|---:|
-| By the title | 1,224 | 89% |
+| By the title | 1,222 | 89% |
 | Not classified (title and ad text both too generic) | 73 | 5% |
 | By the ad text (title too generic) | 72 | 5% |
 
@@ -218,10 +218,10 @@ The code names the occupation family, so listings can be joined to other O\*NET 
 |---|---:|---:|
 | Greenhouse company boards | 851 | 62% |
 | Ashby company boards | 268 | 20% |
-| USAJOBS (federal) | 213 | 16% |
+| USAJOBS (federal) | 211 | 15% |
 | Lever company boards | 37 | 3% |
 
-Left out of the list: 47,050 postings that are not HR jobs, 146 filed under an HR department but doing other work, 444 outside the United States, 0 past their close date, and 0 duplicates.
+Left out of the list: 47,033 postings that are not HR jobs, 146 filed under an HR department but doing other work, 441 outside the United States, 0 past their close date, and 0 duplicates.
 
 5 listings are carried forward from the last good read of a source that could not be read today.
 <!-- stats:end -->
