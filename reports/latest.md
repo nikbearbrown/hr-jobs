@@ -1,6 +1,6 @@
-# HR jobs, 2026-12-26
+# HR jobs, 2026-12-27
 
-**1,317 open HR listings in the United States**, from 48,828 postings read. 1 are new today.
+**1,317 open HR listings in the United States**, from 48,790 postings read. 0 are new today.
 
 No ranking: listings are grouped by sub-discipline, newest first. The full list is [data/current/jobs.csv](../data/current/jobs.csv).
 
@@ -42,7 +42,7 @@ Sector is read from the source (federal) or guessed from the employer's name; ev
 | USAJOBS (series 0201, 0203) | ok: 183 postings |
 | Adzuna (US, HR category) | no key |
 
-Left out: 46,942 postings that are not HR jobs, 134 filed under an HR department but doing other work (assistants, office staff, interns for other teams), 440 outside the United States, 0 past their close date, 0 duplicates.
+Left out: 46,904 postings that are not HR jobs, 134 filed under an HR department but doing other work (assistants, office staff, interns for other teams), 440 outside the United States, 0 past their close date, 0 duplicates.
 
 5 listings are carried forward from the last successful read of a source that could not be read today.
 
@@ -50,6 +50,4 @@ Left out: 46,942 postings that are not HR jobs, 134 filed under an HR department
 
 ## New today
 
-### hris_analytics (1)
-
-- [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101), Nebius. United States · posted 2026-12-25
+Nothing new today.

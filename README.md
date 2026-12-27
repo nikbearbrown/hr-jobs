@@ -12,7 +12,7 @@ sub-discipline, and adds notes about its title. It does not rank anything.
   the sources, the rules) and [docs/hr-job-titles.md](docs/hr-job-titles.md) (what HR titles mean).
 
 <!-- headline:start -->
-**On 2026-12-26 the list holds 1,317 open HR listings** from 313 employers in 45 states and territories (1,137 corporate, 178 federal, 1 healthcare, 1 nonprofit). The daily run read 48,828 postings to find them.
+**On 2026-12-27 the list holds 1,317 open HR listings** from 313 employers in 45 states and territories (1,137 corporate, 178 federal, 1 healthcare, 1 nonprofit). The daily run read 48,790 postings to find them.
 The largest group is talent acquisition (584 listings, 44%). The classifier placed 1,251 listings and left 66 unclassified for a person to look at.
 <!-- headline:end -->
 
@@ -39,7 +39,7 @@ A server reads the sources every day at 05:30 UTC, rewrites the list, and rewrit
 ## What is in the list
 
 <!-- stats:start -->
-Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-26**. The daily run rewrites this section, so it always describes the list as it is now.
+Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-27**. The daily run rewrites this section, so it always describes the list as it is now.
 
 ### At a glance
 
@@ -48,10 +48,10 @@ Counted from [data/current/jobs.csv](data/current/jobs.csv) on **2026-12-26**. T
 | Open HR listings | 1,317 |
 | Employers | 313 |
 | States and territories with a listing | 45 |
-| Postings read to find them | 48,828 |
-| New since the previous run | 1 |
-| Posted in the last 7 days | 116 (9%) |
-| Posted in the last 30 days | 527 (40%) |
+| Postings read to find them | 48,790 |
+| New since the previous run | 0 |
+| Posted in the last 7 days | 113 (9%) |
+| Posted in the last 30 days | 525 (40%) |
 | Listings that state a salary | 350 (27%) |
 | Listings marked remote | 138 (10%) |
 | Listings marked hybrid | 153 (12%) |
@@ -221,7 +221,7 @@ The code names the occupation family, so listings can be joined to other O\*NET 
 | USAJOBS (federal) | 178 | 14% |
 | Lever company boards | 36 | 3% |
 
-Left out of the list: 46,942 postings that are not HR jobs, 134 filed under an HR department but doing other work, 440 outside the United States, 0 past their close date, and 0 duplicates.
+Left out of the list: 46,904 postings that are not HR jobs, 134 filed under an HR department but doing other work, 440 outside the United States, 0 past their close date, and 0 duplicates.
 
 5 listings are carried forward from the last good read of a source that could not be read today.
 <!-- stats:end -->
