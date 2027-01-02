@@ -1,0 +1,127 @@
+{
+ "date": "2027-01-02",
+ "total": 1268,
+ "new_today": 1,
+ "baseline_run": false,
+ "by_sub_discipline": {
+  "military_hr": 48,
+  "labor_relations": 6,
+  "employee_relations": 21,
+  "eeo": 3,
+  "compensation": 91,
+  "benefits_leave": 19,
+  "talent_acquisition": 585,
+  "learning_od": 91,
+  "hris_analytics": 86,
+  "payroll": 34,
+  "hr_operations": 81,
+  "hr_strategy": 31,
+  "generalist": 116,
+  "unclassified": 56
+ },
+ "by_sector": {
+  "corporate": 1128,
+  "federal": 139,
+  "nonprofit": 1
+ },
+ "by_source": {
+  "greenhouse": 837,
+  "ashby": 255,
+  "usajobs": 139,
+  "lever": 37
+ },
+ "classified_by": {
+  "title": 1152,
+  "description": 60,
+  "none": 56
+ },
+ "sub_discipline_by_sector": {
+  "military_hr": {
+   "federal": 48
+  },
+  "labor_relations": {
+   "federal": 5,
+   "corporate": 1
+  },
+  "employee_relations": {
+   "corporate": 18,
+   "federal": 3
+  },
+  "eeo": {
+   "corporate": 3
+  },
+  "compensation": {
+   "federal": 12,
+   "corporate": 79
+  },
+  "benefits_leave": {
+   "federal": 4,
+   "corporate": 15
+  },
+  "talent_acquisition": {
+   "federal": 18,
+   "corporate": 567
+  },
+  "learning_od": {
+   "federal": 3,
+   "corporate": 88
+  },
+  "hris_analytics": {
+   "corporate": 85,
+   "federal": 1
+  },
+  "payroll": {
+   "nonprofit": 1,
+   "corporate": 32,
+   "federal": 1
+  },
+  "hr_operations": {
+   "corporate": 75,
+   "federal": 6
+  },
+  "hr_strategy": {
+   "federal": 9,
+   "corporate": 22
+  },
+  "generalist": {
+   "corporate": 115,
+   "federal": 1
+  },
+  "unclassified": {
+   "federal": 28,
+   "corporate": 28
+  }
+ },
+ "postings_read": 48439,
+ "dropped": {
+  "not_hr": 46600,
+  "outside_us": 442,
+  "hr_department_other_work": 134,
+  "duplicate": 0
+ },
+ "sources": {
+  "company boards (Greenhouse, Lever, Ashby)": "ok: 614 of 631 boards answered",
+  "USAJOBS (series 0201, 0203)": "ok: 143 postings",
+  "Adzuna (US, HR category)": "no key"
+ },
+ "carried_forward": 5,
+ "boards_failed": [
+  "ashby/bain-capital",
+  "ashby/cursor",
+  "ashby/icon",
+  "ashby/trychroma",
+  "greenhouse/abnormalsecurity",
+  "greenhouse/apolloio",
+  "greenhouse/arkoselabs",
+  "greenhouse/cbinsights",
+  "greenhouse/comet",
+  "greenhouse/coursera",
+  "greenhouse/cribl",
+  "greenhouse/pandadoc",
+  "greenhouse/thoughtworks",
+  "greenhouse/udemy",
+  "lever/latch",
+  "lever/metlife",
+  "lever/orbitalsidekick"
+ ]
+}
